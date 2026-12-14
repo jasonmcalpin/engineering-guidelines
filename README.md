@@ -4,6 +4,14 @@ Engineering defaults and reusable skills for long-lived production systems, read
 
 Inspired by [Karpathy-Inspired Claude Code Guidelines](https://github.com/multica-ai/andrej-karpathy-skills). This independent community project is not endorsed by OpenAI, Anthropic, or Andrej Karpathy.
 
+## Why these guidelines exist
+
+Software development is a process of discovery. We can establish a destination and design toward it, but practical experience will reveal requirements, constraints, and opportunities that we could not fully anticipate. When the right direction is uncertain, a deliberate experiment can produce useful knowledge even when its initial hypothesis proves wrong.
+
+Good engineering makes that learning affordable. Clear responsibilities, explicit contracts, replaceable components, and independent definitions allow us to explore alternatives, revise decisions, and evolve individual parts of a system without rebuilding the entire application. Experiments should be bounded and reversible where practical, with their findings informing the architecture rather than accumulating as accidental complexity.
+
+These guidelines exist not to eliminate uncertainty or enforce a rigid development process, but to help humans and coding agents build systems that remain understandable, reliable, and adaptable as their knowledge grows. The goal is not to make every original decision correct; it is to make the cost of discovering and correcting a wrong decision manageable.
+
 ## Principles
 
 1. **Establish intent:** identify contracts, boundaries, assumptions, and architectural decisions before modifying a system.
