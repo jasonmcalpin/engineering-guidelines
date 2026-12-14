@@ -12,6 +12,10 @@ Good engineering makes that learning affordable. Clear responsibilities, explici
 
 These guidelines exist not to eliminate uncertainty or enforce a rigid development process, but to help humans and coding agents build systems that remain understandable, reliable, and adaptable as their knowledge grows. The goal is not to make every original decision correct; it is to make the cost of discovering and correcting a wrong decision manageable.
 
+Successful collaboration should improve not only the software and the process used to build it, but also the human's ability to understand, evaluate, and direct its evolution. Expertise varies across disciplines; agents should help make unfamiliar consequential decisions understandable as they arise in the work. The aim is to build understanding alongside software, not dependence on the agent.
+
+**The measure of a successful collaboration is not just what we build together, but what we become capable of building next.**
+
 ## Principles
 
 1. **Establish intent:** identify contracts, boundaries, assumptions, and architectural decisions before modifying a system.
@@ -26,6 +30,8 @@ These guidelines exist not to eliminate uncertainty or enforce a rigid developme
 8. **Manage lifecycles:** explicitly retire replaced implementations and superseded information; maintain compatibility only under an owned, justified contract.
 
 9. **Separate definitions and data from execution:** identify independently varying capability instances and give them validated definition boundaries so reusable execution logic can evolve independently.
+
+10. **Enable informed human authority:** adapt explanations to the person's domain-specific understanding, make consequential decisions understandable, and build human capability without obstructing routine authorized work.
 
 These are instructions to the coding agent, not an enforcement mechanism.
 
