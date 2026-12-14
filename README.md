@@ -17,6 +17,8 @@ Inspired by [Karpathy-Inspired Claude Code Guidelines](https://github.com/multic
 
 8. **Manage lifecycles:** explicitly retire replaced implementations and superseded information; maintain compatibility only under an owned, justified contract.
 
+9. **Separate definitions and data from execution:** identify independently varying capability instances and give them validated definition boundaries so reusable execution logic can evolve independently.
+
 These are instructions to the coding agent, not an enforcement mechanism.
 
 ## Execution cadence
