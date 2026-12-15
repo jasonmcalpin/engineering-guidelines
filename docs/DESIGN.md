@@ -33,6 +33,14 @@ The decision is **not** automatically to refactor: retain the current structure 
 
 A replacement is not complete merely because the new path works. Obsolete paths remain maintenance obligations while reachable; superseded data may be structurally valid but no longer authoritative. The always-on rules require explicit disposition, and `capability-retirement` supplies the inventory, transition, removal and negative-verification procedure. It complements requirements review, architecture review, refactoring and change verification. Historical retention is distinct from operational compatibility; neither instruction authorizes destructive data changes. See [lifecycle rationale](CAPABILITY_LIFECYCLE.md) and [acceptance cases](CAPABILITY_RETIREMENT_CASES.md).
 
+## Failure and uncertainty semantics
+
+A failed observation is not necessarily a failed operation. A timeout may leave a write committed or a process still running; absent telemetry is not zero; an unavailable lookup is not confirmed absence. Losing these distinctions can turn a seemingly working implementation into an unreliable dependency.
+
+The always-on standard preserves material outcome distinctions and actionable failure evidence. `failure-semantics` supplies the focused cause-to-outcome review; it complements requirements review, regression diagnosis and change verification. The goal is not one universal error taxonomy, exhaustive logging, or a ban on recovery and benign exception suppression. Public errors may be deliberately coarsened to enforce confidentiality, while authorized diagnostics preserve what operators need to investigate and safely recover.
+
+See [acceptance cases](FAILURE_SEMANTICS_CASES.md) for representative evaluation tasks, including the distinction between genuine recovery and merely continuing execution.
+
 ## Non-goals
 
 - Enforcing security boundaries, permissions, or CI policy.
