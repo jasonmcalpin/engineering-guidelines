@@ -33,6 +33,8 @@ Successful collaboration should improve not only the software and the process us
 
 10. **Enable informed human authority:** adapt explanations to the person's domain-specific understanding, make consequential decisions understandable, and build human capability without obstructing routine authorized work.
 
+11. **Preserve failure and uncertainty semantics:** keep consequential errors, unknown states, incomplete work and recovery evidence visible; never invent success or failure to simplify completion.
+
 These are instructions to the coding agent, not an enforcement mechanism.
 
 ## Execution cadence
@@ -50,6 +52,7 @@ AGENTS.md
   change-verification/SKILL.md
   refactoring/SKILL.md
   capability-retirement/SKILL.md
+  failure-semantics/SKILL.md
 docs/
   INSTALLATION.md
   DESIGN.md
@@ -70,13 +73,14 @@ See [installation instructions](docs/INSTALLATION.md) for Codex, Claude Code, an
 | `regression-fix` | Existing behavior regressed and needs diagnosis and recurrence protection |
 | `change-verification` | A substantial change or PR needs contract and acceptance checks |
 | `capability-retirement` | Replace or retire a capability, change authority, expire information, or introduce temporary compatibility |
+| `failure-semantics` | Review consequential error handling, suppressed failures, uncertainty, diagnostics, fallbacks and recovery |
 | `refactoring` | Review architectural fitness during substantial feature extensions, or perform standalone behavior-preserving restructuring |
 
 Skills are optional, task-specific guidance. They do not replace project architecture, domain constraints, or human review.
 
 ## Design and provenance
 
-See [capability lifecycles](docs/CAPABILITY_LIFECYCLE.md), [retirement acceptance cases](docs/CAPABILITY_RETIREMENT_CASES.md), [human-centered interfaces](docs/HUMAN_CENTERED_INTERFACES.md), [standards-first interoperability](docs/STANDARDS_FIRST_INTEROPERABILITY.md), [MCP interface contracts](docs/MCP_INTERFACE_CONTRACTS.md), [adaptability and modularity](docs/ADAPTABILITY.md), [design rationale](docs/DESIGN.md), [task examples](docs/EXAMPLES.md), [requirements-review acceptance cases](docs/REQUIREMENTS_REVIEW_CASES.md), and [attribution](ATTRIBUTION.md).
+See [capability lifecycles](docs/CAPABILITY_LIFECYCLE.md), [retirement acceptance cases](docs/CAPABILITY_RETIREMENT_CASES.md), [human-centered interfaces](docs/HUMAN_CENTERED_INTERFACES.md), [standards-first interoperability](docs/STANDARDS_FIRST_INTEROPERABILITY.md), [MCP interface contracts](docs/MCP_INTERFACE_CONTRACTS.md), [adaptability and modularity](docs/ADAPTABILITY.md), [design rationale](docs/DESIGN.md), [task examples](docs/EXAMPLES.md), [requirements-review acceptance cases](docs/REQUIREMENTS_REVIEW_CASES.md), [failure-semantics acceptance cases](docs/FAILURE_SEMANTICS_CASES.md), and [attribution](ATTRIBUTION.md).
 
 Key departure from the original inspiration: this project explicitly prioritizes maintainable system architecture and dependency-aware contract changes over strictly minimizing changed lines or code size.
 
