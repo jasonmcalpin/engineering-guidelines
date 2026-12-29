@@ -35,6 +35,8 @@ Successful collaboration should improve not only the software and the process us
 
 11. **Preserve failure and uncertainty semantics:** keep consequential errors, unknown states, incomplete work and recovery evidence visible; never invent success or failure to simplify completion.
 
+12. **Reasoning efficiency:** reduce the intelligence, context, and effort required for correct local engineering work without simplifying the product or sacrificing its integrity. Complement human understandability with explicit, discoverable, verifiable contracts for agents.
+
 These are instructions to the coding agent, not an enforcement mechanism.
 
 ## Execution cadence
@@ -80,7 +82,7 @@ Skills are optional, task-specific guidance. They do not replace project archite
 
 ## Design and provenance
 
-See [capability lifecycles](docs/CAPABILITY_LIFECYCLE.md), [retirement acceptance cases](docs/CAPABILITY_RETIREMENT_CASES.md), [human-centered interfaces](docs/HUMAN_CENTERED_INTERFACES.md), [standards-first interoperability](docs/STANDARDS_FIRST_INTEROPERABILITY.md), [MCP interface contracts](docs/MCP_INTERFACE_CONTRACTS.md), [adaptability and modularity](docs/ADAPTABILITY.md), [design rationale](docs/DESIGN.md), [task examples](docs/EXAMPLES.md), [requirements-review acceptance cases](docs/REQUIREMENTS_REVIEW_CASES.md), [failure-semantics acceptance cases](docs/FAILURE_SEMANTICS_CASES.md), and [attribution](ATTRIBUTION.md).
+See [reasoning efficiency](docs/REASONING_EFFICIENCY.md), [capability lifecycles](docs/CAPABILITY_LIFECYCLE.md), [retirement acceptance cases](docs/CAPABILITY_RETIREMENT_CASES.md), [human-centered interfaces](docs/HUMAN_CENTERED_INTERFACES.md), [standards-first interoperability](docs/STANDARDS_FIRST_INTEROPERABILITY.md), [MCP interface contracts](docs/MCP_INTERFACE_CONTRACTS.md), [adaptability and modularity](docs/ADAPTABILITY.md), [design rationale](docs/DESIGN.md), [task examples](docs/EXAMPLES.md), [requirements-review acceptance cases](docs/REQUIREMENTS_REVIEW_CASES.md), [failure-semantics acceptance cases](docs/FAILURE_SEMANTICS_CASES.md), and [attribution](ATTRIBUTION.md).
 
 Key departure from the original inspiration: this project explicitly prioritizes maintainable system architecture and dependency-aware contract changes over strictly minimizing changed lines or code size.
 
