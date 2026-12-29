@@ -40,3 +40,5 @@ Address material friction within the change's scope. Verify representative examp
 ## Relationship to other guidelines
 
 [Standards-first interoperability](STANDARDS_FIRST_INTEROPERABILITY.md) governs protocol and ecosystem contracts between systems. Human-centered engineering governs the cognitive and operational contract with people. Both apply when humans and machines share an interface.
+
+[Reasoning efficiency](REASONING_EFFICIENCY.md) complements this guidance. Humans often maintain a conceptual model of the whole system and use names and boundaries to recall details; agents may reconstruct task context from repository artifacts. Design for both: preserve a coherent system-level mental model and make the relevant local contracts easy to discover without unnecessary reading.
